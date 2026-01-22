@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tazhub LLC - Complete FAQ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100&display=swap" rel="stylesheet">
+    <style>
+    /* 2. Custom Font Assignments */
+    
+    /* Headings: Helvetica Now - Bold but not "Heavy" */
+    h1, h2, h3, h4 {
+        font-family: "Helvetica Now", "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+        font-weight: 700 !important; /* Changed from 900 to 700 */
+        letter-spacing: -0.02em;
+    }
+
+    /* Body/Paragraphs: Inter Thin */
+    /* Note: Added more specific selectors to ensure all text is affected */
+    p, span, li, a, div, button {
+        font-family: 'Inter', sans-serif !important;
+        font-weight: 500 !important; /* Changed from 900 to 100 */
+    }
+
+    /* Ensure specific bold elements in FAQ still look like headers */
+    .toggle-btn span {
+        font-weight: 600 !important; /* Medium-Bold for FAQ questions */
+    }
+
+    /* Smooth transition for mobile menu */
+    #mobile-menu {
+        transition: max-height 0.3s ease-in-out;
+        overflow: hidden;
+    }
+</style>
+</head>
+<body class="bg-[#E9E4EE]">
+
+    <nav class="fixed top-0 left-0 right-0 z-50 w-full bg-gradient-to-l from-[#532C8C] to-[#2D186F] text-white shadow-md">
+        <div class="w-full h-20 px-6 flex items-center justify-between max-w-7xl mx-auto">
+            <a href="#" class="flex items-center gap-3">
+                <div class="w-10 h-10 flex items-center justify-center text-white font-bold text-xl shadow-lg">
+                    <img src="logo1.png" alt="Logo" />
+                </div>
+                <span class="text-xl font-bold tracking-tight">Tazhub LLC</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-white/90">
+                <a href="index.html" class="hover:text-white transition-colors">Home</a>
+                <a href="about.html" class="hover:text-white transition-colors">About</a>
+                <a href="features.html" class="hover:text-white transition-colors">Features</a>
+                <a href="pricing.html" class="hover:text-white transition-colors">Pricing</a>
+                <a href="faq.html" class="text-white font-bold border-b-2 border-white pb-0.5">FAQ</a>
+                <a href="contacts.html" class="hover:text-white transition-colors">Contact</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button class="hidden sm:block bg-[#E9E4EE] text-purple-600 px-6 py-2 rounded font-bold text-sm hover:bg-gray-100 transition-all transform hover:scale-105">
+                    Get Started
+                </button>
+                
+                <button id="menu-toggle" class="md:hidden text-white focus:outline-none">
+                    <i data-lucide="menu" class="w-8 h-8"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="md:hidden max-h-0 bg-[#3a1f63]">
+            <div class="flex flex-col gap-4 p-6 border-t border-white/10">
+                <a href="index.html" class="hover:text-cyan-400 transition-colors">Home</a>
+                <a href="about.html" class="hover:text-cyan-400 transition-colors">About</a>
+                <a href="features.html" class="hover:text-cyan-400 transition-colors">Features</a>
+                <a href="pricing.html" class="hover:text-cyan-400 transition-colors">Pricing</a>
+                <a href="faq.html" class="text-cyan-400 font-bold">FAQ</a>
+                <a href="contacts.html" class="hover:text-cyan-400 transition-colors">Contact</a>
+                <button class="w-full bg-white text-purple-600 py-3 rounded font-bold mt-2">Get Started</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mt-20 bg-gradient-to-r from-[#532C8C]  to-[#2D186F] text-white">
+        <div class="text-center pt-16 pb-20 px-6 max-w-4xl mx-auto">
+            <h1 class="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight">
+                Frequently Asked Questions
+            </h1>
+            <p class="text-base md:text-xl text-white/90 leading-relaxed font-light">
+                Have questions? We've got answers. Our FAQ section covers everything from features and pricing to security, scalability, and support.
+            </p>
+        </div>
+    </div>
+
+    <main class="container mx-auto px-6 py-16 max-w-4xl">
+        
+        <div class="mb-12">
+            <div class="border-b-2 border-cyan-500 mb-8 pb-2">
+                <h2 class="text-2xl font-bold text-slate-900">General</h2>
+            </div>
+            <div class="space-y-4">
+                <div class="group border border-gray-200 rounded-lg bg-white overflow-hidden transition-all duration-200 hover:shadow-sm">
+                    <button class="w-full flex justify-between items-center p-5 text-left focus:outline-none toggle-btn">
+                        <span class="text-slate-800 font-semibold">What is Tazhub LLC?</span>
+                        <i data-lucide="chevron-down" class="text-cyan-500 w-5 h-5 transition-transform duration-300 transform"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 content">
+                        <div class="p-5 pt-0 text-slate-600 leading-relaxed">
+                            Tazhub LLC is a comprehensive software solution designed to streamline business operations. We provide tools for management, analytics, and customer relations all in one platform.
+                        </div>
+                    </div>
+                </div>
+                <div class="group border border-gray-200 rounded-lg bg-white overflow-hidden transition-all duration-200 hover:shadow-sm">
+                    <button class="w-full flex justify-between items-center p-5 text-left focus:outline-none toggle-btn">
+                        <span class="text-slate-800 font-semibold">Who is Tazhub for?</span>
+                        <i data-lucide="chevron-down" class="text-cyan-500 w-5 h-5 transition-transform duration-300 transform"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 content">
+                        <div class="p-5 pt-0 text-slate-600 leading-relaxed">
+                            Tazhub is built for startups, SMEs, and enterprise-level organizations looking to scale their digital infrastructure efficiently.
+                        </div>
+                    </div>
+                </div>
+                <div class="group border border-gray-200 rounded-lg bg-white overflow-hidden transition-all duration-200 hover:shadow-sm">
+                    <button class="w-full flex justify-between items-center p-5 text-left focus:outline-none toggle-btn">
+                        <span class="text-slate-800 font-semibold">Do I need technical knowledge to use Tazhub?</span>
+                        <i data-lucide="chevron-down" class="text-cyan-500 w-5 h-5 transition-transform duration-300 transform"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 content">
+                        <div class="p-5 pt-0 text-slate-600 leading-relaxed">
+                            No, not at all! Tazhub is designed with a user-friendly interface that requires zero coding knowledge to set up and operate.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mb-12">
+            <div class="border-b-2 border-cyan-500 mb-8 pb-2">
+                <h2 class="text-2xl font-bold text-slate-900">Features & Functionality</h2>
+            </div>
+            <div class="space-y-4">
+                <div class="group border border-gray-200 rounded-lg bg-white overflow-hidden transition-all duration-200 hover:shadow-sm">
+                    <button class="w-full flex justify-between items-center p-5 text-left focus:outline-none toggle-btn">
+                        <span class="text-slate-800 font-semibold">What modules are included in Tazhub?</span>
+                        <i data-lucide="chevron-down" class="text-cyan-500 w-5 h-5 transition-transform duration-300 transform"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 content">
+                        <div class="p-5 pt-0 text-slate-600 leading-relaxed">
+                            We include modules for CRM, Project Management, HR, Accounting, and detailed Reporting dashboards.
+                        </div>
+                    </div>
+                </div>
+                <div class="group border border-gray-200 rounded-lg bg-white overflow-hidden transition-all duration-200 hover:shadow-sm">
+                    <button class="w-full flex justify-between items-center p-5 text-left focus:outline-none toggle-btn">
+                        <span class="text-slate-800 font-semibold">Can I customize Tazhub to fit my business?</span>
+                        <i data-lucide="chevron-down" class="text-cyan-500 w-5 h-5 transition-transform duration-300 transform"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 content">
+                        <div class="p-5 pt-0 text-slate-600 leading-relaxed">
+                            Yes, Tazhub is highly modular. You can enable or disable features as needed and customize dashboards to suit your specific workflows.
+                        </div>
+                    </div>
+                </div>
+                <div class="group border border-gray-200 rounded-lg bg-white overflow-hidden transition-all duration-200 hover:shadow-sm">
+                    <button class="w-full flex justify-between items-center p-5 text-left focus:outline-none toggle-btn">
+                        <span class="text-slate-800 font-semibold">Does Tazhub support multiple languages?</span>
+                        <i data-lucide="chevron-down" class="text-cyan-500 w-5 h-5 transition-transform duration-300 transform"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 content">
+                        <div class="p-5 pt-0 text-slate-600 leading-relaxed">
+                            Absolutely. We currently support over 20 languages including English, Spanish, French, German, and Mandarin.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mb-12">
+            <div class="border-b-2 border-cyan-500 mb-8 pb-2">
+                <h2 class="text-2xl font-bold text-slate-900">Pricing & Plans</h2>
+            </div>
+            <div class="space-y-4">
+                <div class="group border border-gray-200 rounded-lg bg-white overflow-hidden transition-all duration-200 hover:shadow-sm">
+                    <button class="w-full flex justify-between items-center p-5 text-left focus:outline-none toggle-btn">
+                        <span class="text-slate-800 font-semibold">How much does Tazhub cost?</span>
+                        <i data-lucide="chevron-down" class="text-cyan-500 w-5 h-5 transition-transform duration-300 transform"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 content">
+                        <div class="p-5 pt-0 text-slate-600 leading-relaxed">
+                            Our plans start at $29/month for small teams. We also offer Enterprise plans with custom pricing. Contact sales for a quote.
+                        </div>
+                    </div>
+                </div>
+                <div class="group border border-gray-200 rounded-lg bg-white overflow-hidden transition-all duration-200 hover:shadow-sm">
+                    <button class="w-full flex justify-between items-center p-5 text-left focus:outline-none toggle-btn">
+                        <span class="text-slate-800 font-semibold">Can I cancel my subscription anytime?</span>
+                        <i data-lucide="chevron-down" class="text-cyan-500 w-5 h-5 transition-transform duration-300 transform"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 content">
+                        <div class="p-5 pt-0 text-slate-600 leading-relaxed">
+                            Yes, you can cancel your subscription at any time from your account settings. You will retain access until the end of your billing cycle.
+                        </div>
+                    </div>
+                </div>
+                <div class="group border border-gray-200 rounded-lg bg-white overflow-hidden transition-all duration-200 hover:shadow-sm">
+                    <button class="w-full flex justify-between items-center p-5 text-left focus:outline-none toggle-btn">
+                        <span class="text-slate-800 font-semibold">Is there a free trial?</span>
+                        <i data-lucide="chevron-down" class="text-cyan-500 w-5 h-5 transition-transform duration-300 transform"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 content">
+                        <div class="p-5 pt-0 text-slate-600 leading-relaxed">
+                            Yes! We offer a 14-day free trial with full access to all features, so you can test Tazhub before committing.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mb-12">
+            <div class="border-b-2 border-cyan-500 mb-8 pb-2">
+                <h2 class="text-2xl font-bold text-slate-900">Security & Support</h2>
+            </div>
+            <div class="space-y-4">
+                <div class="group border border-gray-200 rounded-lg bg-white overflow-hidden transition-all duration-200 hover:shadow-sm">
+                    <button class="w-full flex justify-between items-center p-5 text-left focus:outline-none toggle-btn">
+                        <span class="text-slate-800 font-semibold">Is my data secure with Tazhub?</span>
+                        <i data-lucide="chevron-down" class="text-cyan-500 w-5 h-5 transition-transform duration-300 transform"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 content">
+                        <div class="p-5 pt-0 text-slate-600 leading-relaxed">
+                            Security is our top priority. We use industry-standard AES-256 encryption and are fully GDPR and SOC2 compliant.
+                        </div>
+                    </div>
+                </div>
+                <div class="group border border-gray-200 rounded-lg bg-white overflow-hidden transition-all duration-200 hover:shadow-sm">
+                    <button class="w-full flex justify-between items-center p-5 text-left focus:outline-none toggle-btn">
+                        <span class="text-slate-800 font-semibold">What kind of support do you offer?</span>
+                        <i data-lucide="chevron-down" class="text-cyan-500 w-5 h-5 transition-transform duration-300 transform"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 content">
+                        <div class="p-5 pt-0 text-slate-600 leading-relaxed">
+                            We provide 24/7 email support for all plans. Enterprise customers also get access to dedicated phone support and a success manager.
+                        </div>
+                    </div>
+                </div>
+                <div class="group border border-gray-200 rounded-lg bg-white overflow-hidden transition-all duration-200 hover:shadow-sm">
+                    <button class="w-full flex justify-between items-center p-5 text-left focus:outline-none toggle-btn">
+                        <span class="text-slate-800 font-semibold">Do you provide training or onboarding?</span>
+                        <i data-lucide="chevron-down" class="text-cyan-500 w-5 h-5 transition-transform duration-300 transform"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 content">
+                        <div class="p-5 pt-0 text-slate-600 leading-relaxed">
+                            Yes, we offer comprehensive documentation, video tutorials, and live onboarding webinars to help your team get started.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mb-12">
+            <div class="border-b-2 border-cyan-500 mb-8 pb-2">
+                <h2 class="text-2xl font-bold text-slate-900">Integration & Migration</h2>
+            </div>
+            <div class="space-y-4">
+                <div class="group border border-gray-200 rounded-lg bg-white overflow-hidden transition-all duration-200 hover:shadow-sm">
+                    <button class="w-full flex justify-between items-center p-5 text-left focus:outline-none toggle-btn">
+                        <span class="text-slate-800 font-semibold">Can I integrate Tazhub with other tools?</span>
+                        <i data-lucide="chevron-down" class="text-cyan-500 w-5 h-5 transition-transform duration-300 transform"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 content">
+                        <div class="p-5 pt-0 text-slate-600 leading-relaxed">
+                            Tazhub connects seamlessly with popular tools like Slack, Google Workspace, Salesforce, and over 2,000 apps via Zapier.
+                        </div>
+                    </div>
+                </div>
+                <div class="group border border-gray-200 rounded-lg bg-white overflow-hidden transition-all duration-200 hover:shadow-sm">
+                    <button class="w-full flex justify-between items-center p-5 text-left focus:outline-none toggle-btn">
+                        <span class="text-slate-800 font-semibold">Can I migrate my existing data to Tazhub?</span>
+                        <i data-lucide="chevron-down" class="text-cyan-500 w-5 h-5 transition-transform duration-300 transform"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 content">
+                        <div class="p-5 pt-0 text-slate-600 leading-relaxed">
+                            Yes, we provide easy-to-use import tools for CSV and Excel files. For complex migrations, our support team is happy to assist.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center py-12 mt-8">
+            <h3 class="text-2xl font-bold text-slate-900 mb-3">Still have questions?</h3>
+            <p class="text-slate-600 mb-8">Our team is here to help. Reach out and we'll get back to you as soon as possible.</p>
+            <a href="contacts.html" class="inline-block bg-gradient-to-r from-[#532C8C] to-[#2D186F] hover:from-[#2D186F] hover:to-purple-700 text-white font-semibold py-3 px-8 rounded-md shadow-md transition-all duration-200">
+                Contact Support
+            </a>
+        </div>
+
+    </main>
+    
+    <footer class="relative mt-16 overflow-hidden">
+  <!-- Background -->
+  <div class="absolute inset-0 bg-gradient-to-br from-[#2D186F] via-[#532C8C] to-black"></div>
+
+  <!-- Soft Glow -->
+  <div class="absolute -top-24 -left-24 w-72 h-72 bg-indigo-600/10 rounded-full blur-3xl"></div>
+  <div class="absolute -bottom-24 -right-24 w-72 h-72 bg-purple-600/10 rounded-full blur-3xl"></div>
+
+  <div class="relative max-w-7xl mx-auto px-6 py-12 text-white">
+
+    <!-- Main Footer -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
+
+      <!-- Brand -->
+      <div class="lg:col-span-2 space-y-3">
+        <h3 class="text-xl font-bold">Tazhub LLC</h3>
+        <p class="text-gray-400 text-sm leading-relaxed max-w-md">
+          Future-ready ERP platform combining business, commerce, media
+          and AI tools — all in one ecosystem.
+        </p>
+      </div>
+
+      <!-- Platform -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-4">
+          Platform
+        </h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-indigo-400 transition">Features</a></li>
+          <li><a href="#" class="hover:text-indigo-400 transition">Pricing</a></li>
+          <li><a href="#" class="hover:text-indigo-400 transition">Docs</a></li>
+        </ul>
+      </div>
+
+      <!-- Company -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-4">
+          Company
+        </h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-indigo-400 transition">About</a></li>
+          <li><a href="#" class="hover:text-indigo-400 transition">Contact</a></li>
+          <li><a href="#" class="hover:text-indigo-400 transition">Privacy</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-4">
+          Contact
+        </h4>
+        <p class="text-sm text-gray-300">+880 1799 200102</p>
+        <p class="text-sm text-gray-300">info@tazhubllc.com</p>
+      </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="mt-10 pt-6 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+      <span>© 2026 Tazhub LLC</span>
+
+      <div class="flex gap-5">
+        <a href="#" class="hover:text-white transition">LinkedIn</a>
+        <a href="#" class="hover:text-white transition">Twitter</a>
+        <a href="#" class="hover:text-white transition">Facebook</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+    <script>
+        lucide.createIcons();
+
+        // Mobile Menu Toggle Logic
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            if (mobileMenu.style.maxHeight && mobileMenu.style.maxHeight !== "0px") {
+                mobileMenu.style.maxHeight = "0px";
+            } else {
+                mobileMenu.style.maxHeight = mobileMenu.scrollHeight + "px";
+            }
+        });
+
+        // FAQ Toggle Logic (Preserved)
+        document.querySelectorAll('.toggle-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const svg = button.querySelector('svg'); 
+
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                    if(svg) svg.style.transform = 'rotate(0deg)';
+                } else {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                    if(svg) svg.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

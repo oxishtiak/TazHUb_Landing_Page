@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+    <title>Tazhub</title>
+    <style>
+        /* Custom animation for the scroll arrow */
+        @keyframes bounce-slow {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(10px); }
+        }
+        .animate-bounce-slow {
+            animation: bounce-slow 2s infinite;
+        }
+        /* Smooth transition for mobile menu */
+        #mobile-menu {
+            transition: all 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-[#E9E4EE] font-sans antialiased">
+
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-8xl mx-auto px-6 h-20 flex items-center justify-between">
+            
+            <a href="#" class="flex items-center gap-3">
+                <div class="w-10 h-10 flex items-center justify-center text-white font-bold text-xl shadow-lg">
+                    <img src="logo.png" alt="Logo">
+                </div>
+                <span class="text-2xl font-bold text-gray-900 tracking-tight">Tazhub LLC</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-gray-600 font-medium">
+                <a href="index.html" class="hover:text-blue-600 transition-colors">Home</a>
+                <a href="about.html" class="hover:text-blue-600 transition-colors">About</a>
+                <a href="features.html" class="hover:text-blue-600 transition-colors">Features</a>
+                <a href="pricing.html" class="hover:text-blue-600 transition-colors">Pricing</a>
+                <a href="faq.html" class="hover:text-blue-600 transition-colors">FAQ</a>
+                <a href="contacts.html" class="hover:text-blue-600 transition-colors">Contact</a>
+            </div>
+
+            <button class="hidden md:block bg-gradient-to-r from-[#532C8C] to-[#2D186F] hover:from-[#532C8C] hover:to-blue-700 text-white px-5 py-2 rounded-xl font-bold shadow-lg shadow-blue-500/30 transition-all transform hover:scale-105">
+                Get Started
+            </button>
+            
+            <button id="menu-btn" class="md:hidden text-gray-600 focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-8 h-8">
+                    <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100 absolute w-full left-0 shadow-xl">
+            <div class="px-6 pt-2 pb-6 space-y-4 flex flex-col text-gray-600 font-medium">
+                <a href="index.html" class="py-2 border-b border-gray-50 hover:text-blue-600">Home</a>
+                <a href="about.html" class="py-2 border-b border-gray-50 hover:text-blue-600">About</a>
+                <a href="features.html" class="py-2 border-b border-gray-50 hover:text-blue-600">Features</a>
+                <a href="pricing.html" class="py-2 border-b border-gray-50 hover:text-blue-600">Pricing</a>
+                <a href="faq.html" class="py-2 border-b border-gray-50 hover:text-blue-600">FAQ</a>
+                <a href="contacts.html" class="py-2 border-b border-gray-50 hover:text-blue-600">Contact</a>
+                <button class="w-full mt-4 bg-gradient-to-r from-[#532C8C] to-[#2D186F] text-white py-3 rounded-xl font-bold">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-[#2e1065] via-[#0f0518] to-black min-h-[calc(100vh-80px)] overflow-hidden flex items-center">
+        
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
+            <div class="absolute top-[-10%] left-[-10%] w-[500px] h-[500px] bg-purple-600/20 rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-0 right-0 w-[600px] h-[600px] bg-blue-600/10 rounded-full blur-[120px]"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 py-12 md:py-20 relative z-10 w-full grid lg:grid-cols-2 gap-12 items-center">
+            
+            <div class="space-y-8">
+                
+                <div class="flex items-center gap-4">
+                    <div class="flex -space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-teal-400 border-2 border-[#1a0b2e]"></div>
+                        <div class="w-10 h-10 rounded-full bg-amber-400 border-2 border-[#1a0b2e]"></div>
+                        <div class="w-10 h-10 rounded-full bg-emerald-500 border-2 border-[#1a0b2e]"></div>
+                        <div class="w-10 h-10 rounded-full bg-rose-500 border-2 border-[#1a0b2e]"></div>
+                    </div>
+                    <span class="text-gray-300 font-medium">Trusted by 500+ Enterprises</span>
+                </div>
+
+                <h1 class="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white leading-[1.1]">
+                    ERP + Website + Commerce <br>
+                    All in One <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500">
+                        Powerful Hub
+                    </span>
+                </h1>
+
+                <p class="text-xl text-gray-400 font-light max-w-lg">
+                    Future-Ready ERP for Growing Enterprises
+                </p>
+
+                <div class="flex flex-wrap gap-4 pt-2">
+                    <button class="px-8 py-4 rounded-xl bg-gradient-to-r from-[#532C8C] via-teal-900 to-[#2D186F] hover:to-teal-700 text-white font-bold text-lg shadow-lg shadow-cyan-500/20 flex items-center gap-2 transition-transform hover:scale-105">
+                        Start Free Trial 
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-5 h-5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                        </svg>
+                    </button>
+
+                    <button class="px-8 py-4 rounded-xl border border-gray-600 text-white hover:bg-white/5 text-lg transition-colors transition-transform hover:scale-105 shadow-md">
+                        Watch Demo
+                    </button>
+                </div>
+            </div>
+
+            <div class="relative mt-10 lg:mt-0">
+                <p class="text-right text-gray-300 mb-3 text-sm font-semibold tracking-wide uppercase">One Dashboard, Endless Possibilities</p>
+                
+                <div class="relative group">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-cyan-500 to-purple-600 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+                    
+                    <div class="relative rounded-2xl bg-[#0f172a] border border-gray-700 overflow-hidden shadow-2xl">
+                        <img 
+                            src="dashboard.png" 
+                            alt="App Dashboard" 
+                            class="w-full h-auto object-cover opacity-90 hover:opacity-100 transition-opacity"
+                        >
+                        
+                        <div class="absolute inset-0 pointer-events-none border-[6px] border-[#0f172a] rounded-2xl"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white/50 animate-bounce-slow">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-8 h-8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+            </svg>
+        </div>
+
+    </header>
+    <section class="w-full bg-black py-24 px-6 md:px-12">
+        <div class="max-w-6xl mx-auto">
+            
+            <div class="text-center mb-16 space-y-4">
+                <h3 class="text-xs font-bold tracking-[0.2em] text-gray-500 uppercase">
+                    About Tazhub
+                </h3>
+                <h2 class="text-4xl md:text-6xl text-white font-serif-custom leading-tight">
+                    Modern Cloud-Ready <br>
+                    ERP Solutions for <br>
+                    Growing Enterprises
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 md:gap-24 text-gray-400 leading-relaxed mb-24 text-sm md:text-base">
+                <div class="space-y-6">
+                    <p>
+                        Tazhub LLC delivers modern, cloud-ready ERP solutions designed to simplify complex business operations. Our platform is built to support organizations of all sizes by offering flexible modules that adapt to your unique workflow.
+                    </p>
+                    <p>
+                        With Tazhub, businesses can manage websites, accounting, sales, HR, CRM, eCommerce, and content publishing—without relying on multiple tools or platforms.
+                    </p>
+                </div>
+                <div class="space-y-6">
+                    <p>
+                        Our goal is to empower enterprises with technology that drives efficiency, transparency, and growth. Whether you're managing one business or multiple brands, Tazhub ensures everything stays connected, secure, and scalable.
+                    </p>
+                    <p>
+                        From startups to growing enterprises, we help businesses streamline operations, improve productivity, and scale faster with smart, customizable software that grows with your needs.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                
+                <div class="bg-[#0f1218] border border-gray-800 p-6 rounded-xl flex flex-col items-center justify-center gap-3 hover:bg-[#1a1f2e] transition-colors group text-center h-32">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6 text-white group-hover:text-blue-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 16.5V9.75m0 0l3 3m-3-3l-3 3M6.75 19.5a4.5 4.5 0 01-1.41-8.775 5.25 5.25 0 0110.233-2.33 3 3 0 013.758 3.848A3.752 3.752 0 0118 19.5H6.75z" />
+                    </svg>
+                    <span class="text-white text-sm font-medium">Cloud Ready</span>
+                </div>
+
+                <div class="bg-[#0f1218] border border-gray-800 p-6 rounded-xl flex flex-col items-center justify-center gap-3 hover:bg-[#1a1f2e] transition-colors group text-center h-32">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6 text-white group-hover:text-blue-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
+                    </svg>
+                    <span class="text-white text-sm font-medium">Secure</span>
+                </div>
+
+                <div class="bg-[#0f1218] border border-gray-800 p-6 rounded-xl flex flex-col items-center justify-center gap-3 hover:bg-[#1a1f2e] transition-colors group text-center h-32">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6 text-white group-hover:text-blue-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941" />
+                    </svg>
+                    <span class="text-white text-sm font-medium">Scalable</span>
+                </div>
+
+                <div class="bg-[#0f1218] border border-gray-800 p-6 rounded-xl flex flex-col items-center justify-center gap-3 hover:bg-[#1a1f2e] transition-colors group text-center h-32">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6 text-white group-hover:text-blue-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 3v1.5M4.5 8.25H3m18 0h-1.5M4.5 12h1.5m1.5 0v-1.5m0 6.375l3-3m0 0l3 3m-3-3V19.5" />
+                    </svg>
+                    <span class="text-white text-sm font-medium">Integration</span>
+                </div>
+
+                <div class="bg-[#0f1218] border border-gray-800 p-6 rounded-xl flex flex-col items-center justify-center gap-3 hover:bg-[#1a1f2e] transition-colors group text-center h-32">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6 text-white group-hover:text-blue-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z" />
+                    </svg>
+                    <span class="text-white text-sm font-medium">Support</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <section class="bg-[#E9E4EE]">
+    <section class="max-w-7xl mx-auto px-6 py-20 ">
+        
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-16">
+            <div class="max-w-2xl">
+                <span class="text-purple-600 font-bold tracking-wider text-sm uppercase mb-2 block">Comprehensive Features</span>
+                <h2 class="text-5xl md:text-6xl font-bold text-slate-900 leading-tight">
+                    Everything Your <br> Business Needs
+                </h2>
+            </div>
+            <p class="max-w-lg text-gray-500 text-lg leading-relaxed">
+                Tazhub offers flexible modules that adapt to your unique workflow, helping you manage every aspect of your business from a single unified platform.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+            
+            <div class="bg-fuchsia-50 rounded-3xl p-8 flex flex-col h-full hover:shadow-lg transition-shadow duration-300">
+                <div class="bg-white rounded-xl shadow-sm p-2 mb-8 overflow-hidden">
+                    <img src="https://placehold.co/400x250/f5f3ff/a78bfa?text=ERP+Dashboard" alt="ERP Builder" class="w-full h-auto rounded-lg object-cover">
+                </div>
+                <div class="mt-auto">
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Unified ERP + Website Builder</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">
+                        Create stunning, SEO-ready websites using drag-and-drop tools and ready-made templates with built-in analytics.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-emerald-50 rounded-3xl p-8 flex flex-col h-full hover:shadow-lg transition-shadow duration-300">
+                <h3 class="text-xl font-bold text-slate-900 text-center mb-8">Core ERP Modules</h3>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-4 mb-4">
+                    <div class="flex flex-col items-center gap-2">
+                        <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-emerald-600 shadow-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" /></svg>
+                        </div>
+                        <span class="text-xs font-medium text-gray-600">HR</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-2">
+                        <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-emerald-600 shadow-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5m.75-9l3-3 2.148 2.148A12.061 12.061 0 0116.5 7.605" /></svg>
+                        </div>
+                        <span class="text-xs font-medium text-gray-600">Accounting</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-2">
+                        <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-emerald-600 shadow-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 7.5l-.625 10.632a2.25 2.25 0 01-2.247 2.118H6.622a2.25 2.25 0 01-2.247-2.118L3.75 7.5m8.25 3v6.75m0 0l-3-3m3 3l3-3M3.375 7.5h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z" /></svg>
+                        </div>
+                        <span class="text-xs font-medium text-gray-600">Inventory</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-2">
+                        <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-emerald-600 shadow-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 20.25c4.97 0 9-3.694 9-8.25s-4.03-8.25-9-8.25S3 7.444 3 12c0 2.104.859 4.023 2.273 5.48.432.447.74 1.04.586 1.641a4.483 4.483 0 01-.923 1.785A5.969 5.969 0 006 21c1.282 0 2.47-.402 3.445-1.087.81.22 1.668.337 2.555.337z" /></svg>
+                        </div>
+                        <span class="text-xs font-medium text-gray-600">CRM</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-2">
+                        <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-emerald-600 shadow-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941" /></svg>
+                        </div>
+                        <span class="text-xs font-medium text-gray-600">Sales</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-2">
+                        <div class="w-12 h-12 bg-white rounded-xl flex items-center justify-center text-emerald-600 shadow-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 00.75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 00-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0112 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 01-.673-.38m0 0A2.18 2.18 0 013 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 013.413-.387m7.5 0V5.25A2.25 2.25 0 0013.5 3h-3a2.25 2.25 0 00-2.25 2.25v.894m7.5 0a48.667 48.667 0 00-7.5 0M12 12.75h.008v.008H12v-.008z" /></svg>
+                        </div>
+                        <span class="text-xs font-medium text-gray-600">Projects</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-amber-50 rounded-3xl p-8 flex flex-col h-full hover:shadow-lg transition-shadow duration-300">
+                <div class="bg-white rounded-xl shadow-sm p-2 mb-8 overflow-hidden">
+                    <img src="https://placehold.co/400x250/fffbeb/fcd34d?text=Commerce+Store" alt="Commerce Store" class="w-full h-auto rounded-lg object-cover">
+                </div>
+                <div class="mt-auto">
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Commerce & Digital Business</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">
+                        Launch and manage your eCommerce store with subscriptions, memberships, and multi-channel sales integration.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            
+            <div class="bg-blue-50 rounded-3xl p-8 flex items-start gap-6 hover:shadow-lg transition-shadow duration-300">
+                <div class="shrink-0 w-16 h-16 bg-blue-500 rounded-2xl flex items-center justify-center text-white shadow-md">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" /></svg>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Content & Engagement</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Publish blogs, magazines, surveys, and polls to engage your audience. Collect feedback, conduct research, and grow communities using built-in engagement tools.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-rose-50 rounded-3xl p-8 flex items-start gap-6 hover:shadow-lg transition-shadow duration-300">
+                <div class="shrink-0 w-16 h-16 bg-rose-500 rounded-2xl flex items-center justify-center text-white shadow-md">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12.76c0 1.6 1.123 2.994 2.707 3.227 1.068.157 2.148.279 3.238.364.466.037.893.281 1.153.671L12 21l2.652-3.978c.26-.39.687-.634 1.153-.67 1.09-.086 2.17-.208 3.238-.365 1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z" /></svg>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Productivity & Collaboration</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Boost team productivity with chat, document sharing, approval workflows, calendars, and role-based access control—secure and efficient collaboration made easy.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+
+    </section>
+    <section class="max-w-7xl mx-auto px-6 py-24 flex flex-col lg:flex-row items-center gap-16 overflow-hidden">
+        
+        <div class="w-full lg:w-1/2 relative">
+            <div class="absolute inset-0 bg-purple-600 blur-3xl opacity-20 rounded-full transform scale-90"></div>
+            
+            <div class="relative z-10 rounded-xl shadow-2xl overflow-hidden border border-gray-100 bg-gray-900">
+                <img 
+                    src="Intelligent.png" 
+                    alt="Tazhub Intelligent Dashboard" 
+                    class="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-500"
+                >
+            </div>
+        </div>
+
+        <div class="w-full lg:w-1/2 space-y-8">
+            
+            <div>
+                <span class="text-purple-600 font-bold tracking-widest text-xs uppercase mb-3 block">
+                    Intelligent Dashboard
+                </span>
+                <h2 class="text-4xl md:text-5xl font-bold text-slate-900 leading-tight">
+                    Your Central Hub for <br>
+                    Smarter Decisions
+                </h2>
+            </div>
+
+            <div class="space-y-4 text-gray-600 text-lg leading-relaxed">
+                <p>
+                    Tazhub’s intelligent dashboard brings all your business data into one place. Manage pages, workflows, users, and performance metrics seamlessly—without switching between systems.
+                </p>
+                <p>
+                    Gain real-time insights, track KPIs, optimize operations, and make data-driven decisions faster.
+                </p>
+                <p class="text-sm">
+                    From finance to sales, content to HR—your entire business ecosystem is connected and simplified in a single dashboard.
+                </p>
+            </div>
+
+            <ul class="space-y-3 pt-2">
+                
+                <li class="flex items-center gap-3">
+                    <div class="shrink-0 w-6 h-6 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4">
+                            <path fill-rule="evenodd" d="M19.916 4.626a.75.75 0 01.208 1.04l-9 13.5a.75.75 0 01-1.154.114l-6-6a.75.75 0 011.06-1.06l5.353 5.353 8.493-12.739a.75.75 0 011.04-.208z" clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <span class="text-gray-700 font-medium">Real-time KPI tracking</span>
+                </li>
+
+                <li class="flex items-center gap-3">
+                    <div class="shrink-0 w-6 h-6 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4">
+                            <path fill-rule="evenodd" d="M19.916 4.626a.75.75 0 01.208 1.04l-9 13.5a.75.75 0 01-1.154.114l-6-6a.75.75 0 011.06-1.06l5.353 5.353 8.493-12.739a.75.75 0 011.04-.208z" clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <span class="text-gray-700 font-medium">Unified data insights</span>
+                </li>
+
+                <li class="flex items-center gap-3">
+                    <div class="shrink-0 w-6 h-6 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4">
+                            <path fill-rule="evenodd" d="M19.916 4.626a.75.75 0 01.208 1.04l-9 13.5a.75.75 0 01-1.154.114l-6-6a.75.75 0 011.06-1.06l5.353 5.353 8.493-12.739a.75.75 0 011.04-.208z" clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <span class="text-gray-700 font-medium">Customizable reports</span>
+                </li>
+
+                <li class="flex items-center gap-3">
+                    <div class="shrink-0 w-6 h-6 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4">
+                            <path fill-rule="evenodd" d="M19.916 4.626a.75.75 0 01.208 1.04l-9 13.5a.75.75 0 01-1.154.114l-6-6a.75.75 0 011.06-1.06l5.353 5.353 8.493-12.739a.75.75 0 011.04-.208z" clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <span class="text-gray-700 font-medium">Multi-business management</span>
+                </li>
+            </ul>
+
+        </div>
+
+    </section></section>
+    <section class="relative w-full py-24 px-6 overflow-hidden bg-[#0a0510]">
+        
+        <div class="absolute inset-0 w-full h-full pointer-events-none">
+            <div class="absolute top-1/4 -left-20 w-[600px] h-[600px] bg-purple-900/40 rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-1/4 right-0 w-[500px] h-[500px] bg-indigo-900/30 rounded-full blur-[100px]"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto flex flex-col items-center text-center">
+            
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-cyan-500/30 bg-cyan-950/30 backdrop-blur-sm mb-8">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4 text-cyan-400">
+                    <path fill-rule="evenodd" d="M9 4.5a.75.75 0 01.721.544l.813 2.846a3.75 3.75 0 002.576 2.576l2.846.813a.75.75 0 010 1.442l-2.846.813a3.75 3.75 0 00-2.576 2.576l-.813 2.846a.75.75 0 01-1.442 0l-.813-2.846a3.75 3.75 0 00-2.576-2.576l-2.846-.813a.75.75 0 010-1.442l2.846-.813a3.75 3.75 0 002.576-2.576l.813-2.846A.75.75 0 019 4.5zM9 15a.75.75 0 01.75.75v1.5h1.5a.75.75 0 010 1.5h-1.5v1.5a.75.75 0 01-1.5 0v-1.5h-1.5a.75.75 0 010-1.5h1.5v-1.5A.75.75 0 019 15z" clip-rule="evenodd" />
+                </svg>
+                <span class="text-cyan-400 text-xs font-bold tracking-widest uppercase">AI-Powered</span>
+            </div>
+
+            <h2 class="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight tracking-tight">
+                Smarter Leads. <br>
+                Faster Growth.
+            </h2>
+
+            <p class="text-xl text-gray-300 font-medium mb-6">
+                Transform your growth strategy with intelligent data insights
+            </p>
+
+            <p class="text-gray-400 leading-relaxed max-w-2xl mb-12 text-sm md:text-base">
+                Tazhub’s AI-powered lead generation tools help businesses identify, attract, and convert high-quality leads. Using intelligent data insights, our system empowers sales and marketing teams to target the right audience and stand out in competitive B2B markets.
+            </p>
+
+            <div class="relative w-full max-w-2xl mb-12 group">
+                <div class="absolute -inset-1 bg-gradient-to-r from-cyan-500 via-purple-500 to-pink-500 rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-1000"></div>
+                
+                <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10 bg-black">
+                    <img 
+                        src="ai_image.png" 
+                        alt="AI Network" 
+                        class="w-full h-auto object-cover opacity-80"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                </div>
+            </div>
+
+            <button class="px-8 py-3 rounded-lg bg-gradient-to-r from-[#532C8C] to-purple-600 hover:to-purple-500 text-white font-semibold flex items-center gap-2 transition-transform hover:scale-105 shadow-lg shadow-purple-500/20">
+                Explore AI Tools
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-4 h-4">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+            </button>
+
+        </div>
+    </section>
+    <section class="bg-[#E9E4EE]">
+    <section class="max-w-7xl mx-auto px-6 py-24">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold text-[#0f172a] mb-4 tracking-tight">
+                Start using Tazhub with zero setup hassle
+            </h2>
+            <p class="text-gray-500 text-lg mb-8">
+                Enjoy a 14-day free trial, then choose plans starting from only $5/month
+            </p>
+            
+            <button class="bg-gradient-to-r from-[#532C8C] via-teal-900 to-[#2D186F] hover:bg-[#9a3412] text-white px-8 py-3.5 rounded-lg font-bold flex items-center gap-2 mx-auto transition-transform hover:scale-105 shadow-md">
+                Start Free Trial 
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-4 h-4">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+            </button>
+            
+            <p class="text-xs text-gray-400 mt-4">
+                
+            </p>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 py-12">
+
+    <!-- Header -->
+    <div class="text-center mb-12">
+      <h1 class="text-3xl md:text-4xl font-bold text-slate-800">
+        ERP Platform Modules
+      </h1>
+      <p class="text-slate-500 mt-3">
+        Everything you need to run your business in one platform
+      </p>
+    </div>
+
+    <!-- Modules Grid -->
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
+
+      <!-- Website -->
+      <div class="bg-white rounded-2xl p-6 flex flex-col items-center shadow-md hover:shadow-xl transition hover:-translate-y-2">
+        <img src="https://img.icons8.com/color/96/domain.png" class="w-14 h-14 mb-4" />
+        <h3 class="font-semibold text-slate-800">Website</h3>
+      </div>
+
+      <!-- Blog -->
+      <div class="bg-white rounded-2xl p-6 flex flex-col items-center shadow-md hover:shadow-xl transition hover:-translate-y-2">
+        <img src="https://img.icons8.com/color/96/blog.png" class="w-14 h-14 mb-4" />
+        <h3 class="font-semibold text-slate-800">Blog</h3>
+      </div>
+
+      <!-- Survey -->
+      <div class="bg-white rounded-2xl p-6 flex flex-col items-center shadow-md hover:shadow-xl transition hover:-translate-y-2">
+        <img src="https://img.icons8.com/color/96/survey.png" class="w-14 h-14 mb-4" />
+        <h3 class="font-semibold text-slate-800">Survey</h3>
+      </div>
+
+      <!-- Ecommerce -->
+      <div class="bg-white rounded-2xl p-6 flex flex-col items-center shadow-md hover:shadow-xl transition hover:-translate-y-2">
+        <img src="https://img.icons8.com/color/96/shopping-cart.png" class="w-14 h-14 mb-4" />
+        <h3 class="font-semibold text-slate-800">Ecommerce</h3>
+      </div>
+
+      <!-- CRM (FIXED) -->
+      <div class="bg-white rounded-2xl p-6 flex flex-col items-center shadow-md hover:shadow-xl transition hover:-translate-y-2">
+        <img src="https://cdn-icons-png.flaticon.com/512/726/726476.png" class="w-14 h-14 mb-4" />
+        <h3 class="font-semibold text-slate-800">CRM</h3>
+      </div>
+
+      <!-- Accounting -->
+      <div class="bg-white rounded-2xl p-6 flex flex-col items-center shadow-md hover:shadow-xl transition hover:-translate-y-2">
+        <img src="https://img.icons8.com/color/96/accounting.png" class="w-14 h-14 mb-4" />
+        <h3 class="font-semibold text-slate-800">Accounting</h3>
+      </div>
+
+      <!-- Email (Updated Icon) -->
+      <div class="bg-white rounded-2xl p-6 flex flex-col items-center shadow-md hover:shadow-xl transition hover:-translate-y-2">
+        <img src="https://img.icons8.com/color/96/new-post.png" class="w-14 h-14 mb-4" />
+        <h3 class="font-semibold text-slate-800">Email</h3>
+      </div>
+
+      <!-- LMS -->
+      <div class="bg-white rounded-2xl p-6 flex flex-col items-center shadow-md hover:shadow-xl transition hover:-translate-y-2">
+        <img src="https://img.icons8.com/color/96/classroom.png" class="w-14 h-14 mb-4" />
+        <h3 class="font-semibold text-slate-800">LMS</h3>
+      </div>
+
+      <!-- HR -->
+      <div class="bg-white rounded-2xl p-6 flex flex-col items-center shadow-md hover:shadow-xl transition hover:-translate-y-2">
+        <img src="https://img.icons8.com/color/96/conference-call.png" class="w-14 h-14 mb-4" />
+        <h3 class="font-semibold text-slate-800">HR</h3>
+      </div>
+
+      <!-- Companies -->
+      <div class="bg-white rounded-2xl p-6 flex flex-col items-center shadow-md hover:shadow-xl transition hover:-translate-y-2">
+        <img src="https://img.icons8.com/color/96/company.png" class="w-14 h-14 mb-4" />
+        <h3 class="font-semibold text-slate-800">Companies</h3>
+      </div>
+
+      <!-- Leads (FIXED) -->
+      <div class="bg-white rounded-2xl p-6 flex flex-col items-center shadow-md hover:shadow-xl transition hover:-translate-y-2">
+        <img src="https://cdn-icons-png.flaticon.com/512/1077/1077063.png" class="w-14 h-14 mb-4" />
+        <h3 class="font-semibold text-slate-800">Leads</h3>
+      </div>
+
+      <!-- Sales -->
+      <div class="bg-white rounded-2xl p-6 flex flex-col items-center shadow-md hover:shadow-xl transition hover:-translate-y-2">
+        <img src="https://img.icons8.com/color/96/sales-performance.png" class="w-14 h-14 mb-4" />
+        <h3 class="font-semibold text-slate-800">Sales</h3>
+      </div>
+
+    </div>
+
+    
+
+  </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 max-w-5xl mx-auto">
+            
+            <div class="flex items-center gap-3 bg-gray-50 p-4 rounded-lg">
+                <div class="shrink-0 w-5 h-5 rounded-full bg-purple-600 flex items-center justify-center text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-3 h-3"><path fill-rule="evenodd" d="M19.916 4.626a.75.75 0 01.208 1.04l-9 13.5a.75.75 0 01-1.154.114l-6-6a.75.75 0 011.06-1.06l5.353 5.353 8.493-12.739a.75.75 0 011.04-.208z" clip-rule="evenodd" /></svg>
+                </div>
+                <span class="text-sm font-medium text-gray-700">All core ERP modules included</span>
+            </div>
+
+            <div class="flex items-center gap-3 bg-gray-50 p-4 rounded-lg">
+                <div class="shrink-0 w-5 h-5 rounded-full bg-purple-600 flex items-center justify-center text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-3 h-3"><path fill-rule="evenodd" d="M19.916 4.626a.75.75 0 01.208 1.04l-9 13.5a.75.75 0 01-1.154.114l-6-6a.75.75 0 011.06-1.06l5.353 5.353 8.493-12.739a.75.75 0 011.04-.208z" clip-rule="evenodd" /></svg>
+                </div>
+                <span class="text-sm font-medium text-gray-700">Website builder with templates</span>
+            </div>
+
+            <div class="flex items-center gap-3 bg-gray-50 p-4 rounded-lg">
+                <div class="shrink-0 w-5 h-5 rounded-full bg-purple-600 flex items-center justify-center text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-3 h-3"><path fill-rule="evenodd" d="M19.916 4.626a.75.75 0 01.208 1.04l-9 13.5a.75.75 0 01-1.154.114l-6-6a.75.75 0 011.06-1.06l5.353 5.353 8.493-12.739a.75.75 0 011.04-.208z" clip-rule="evenodd" /></svg>
+                </div>
+                <span class="text-sm font-medium text-gray-700">eCommerce integration</span>
+            </div>
+
+            <div class="flex items-center gap-3 bg-gray-50 p-4 rounded-lg">
+                <div class="shrink-0 w-5 h-5 rounded-full bg-purple-600 flex items-center justify-center text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-3 h-3"><path fill-rule="evenodd" d="M19.916 4.626a.75.75 0 01.208 1.04l-9 13.5a.75.75 0 01-1.154.114l-6-6a.75.75 0 011.06-1.06l5.353 5.353 8.493-12.739a.75.75 0 011.04-.208z" clip-rule="evenodd" /></svg>
+                </div>
+                <span class="text-sm font-medium text-gray-700">AI lead generation tools</span>
+            </div>
+
+            <div class="flex items-center gap-3 bg-gray-50 p-4 rounded-lg">
+                <div class="shrink-0 w-5 h-5 rounded-full bg-purple-600 flex items-center justify-center text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-3 h-3"><path fill-rule="evenodd" d="M19.916 4.626a.75.75 0 01.208 1.04l-9 13.5a.75.75 0 01-1.154.114l-6-6a.75.75 0 011.06-1.06l5.353 5.353 8.493-12.739a.75.75 0 011.04-.208z" clip-rule="evenodd" /></svg>
+                </div>
+                <span class="text-sm font-medium text-gray-700">Multi-user collaboration</span>
+            </div>
+
+            <div class="flex items-center gap-3 bg-gray-50 p-4 rounded-lg">
+                <div class="shrink-0 w-5 h-5 rounded-full bg-purple-600 flex items-center justify-center text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-3 h-3"><path fill-rule="evenodd" d="M19.916 4.626a.75.75 0 01.208 1.04l-9 13.5a.75.75 0 01-1.154.114l-6-6a.75.75 0 011.06-1.06l5.353 5.353 8.493-12.739a.75.75 0 011.04-.208z" clip-rule="evenodd" /></svg>
+                </div>
+                <span class="text-sm font-medium text-gray-700">24/7 customer support</span>
+            </div>
+            
+        </div>
+
+    </section>
+    <section class="max-w-3xl mx-auto px-6 py-24">
+        
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold text-slate-900 mb-4 tracking-tight">
+                Have questions? We've got answers.
+            </h2>
+            <p class="text-gray-500 text-lg">
+                Everything you need to know about Tazhub
+            </p>
+        </div>
+
+        <div class="space-y-4">
+
+            <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
+                <button class="w-full flex items-center justify-between p-6 text-left focus:outline-none" onclick="toggleAccordion(1)">
+                    <span class="font-bold text-slate-900">What is Tazhub LLC?</span>
+                    <span id="icon-1" class="text-purple-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+                            <path fill-rule="evenodd" d="M3.75 12a.75.75 0 01.75-.75h15a.75.75 0 010 1.5h-15a.75.75 0 01-.75-.75z" clip-rule="evenodd" />
+                        </svg>
+                    </span>
+                </button>
+                <div id="content-1" class="px-6 pb-6 text-gray-600 leading-relaxed text-sm block">
+                    Tazhub LLC is an all-in-one enterprise platform that combines ERP, Website Builder, eCommerce, Media Publishing, and AI-powered tools into a single, powerful solution designed to help businesses streamline operations and scale faster.
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
+                <button class="w-full flex items-center justify-between p-6 text-left focus:outline-none" onclick="toggleAccordion(2)">
+                    <span class="font-bold text-slate-900">How much does Tazhub cost?</span>
+                    <span id="icon-2" class="text-purple-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+                            <path fill-rule="evenodd" d="M12 3.75a.75.75 0 01.75.75v6.75h6.75a.75.75 0 010 1.5h-6.75v6.75a.75.75 0 01-1.5 0v-6.75H4.5a.75.75 0 010-1.5h6.75V4.5a.75.75 0 01.75-.75z" clip-rule="evenodd" />
+                        </svg>
+                    </span>
+                </button>
+                <div id="content-2" class="px-6 pb-6 text-gray-600 leading-relaxed text-sm hidden">
+                    Plans start from $5/month. We offer a 14-day free trial so you can explore all features before committing.
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
+                <button class="w-full flex items-center justify-between p-6 text-left focus:outline-none" onclick="toggleAccordion(3)">
+                    <span class="font-bold text-slate-900">Can I integrate Tazhub with existing systems?</span>
+                    <span id="icon-3" class="text-purple-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+                            <path fill-rule="evenodd" d="M12 3.75a.75.75 0 01.75.75v6.75h6.75a.75.75 0 010 1.5h-6.75v6.75a.75.75 0 01-1.5 0v-6.75H4.5a.75.75 0 010-1.5h6.75V4.5a.75.75 0 01.75-.75z" clip-rule="evenodd" />
+                        </svg>
+                    </span>
+                </button>
+                <div id="content-3" class="px-6 pb-6 text-gray-600 leading-relaxed text-sm hidden">
+                    Yes, Tazhub offers API support and standard integrations to connect seamlessly with your existing tools.
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
+                <button class="w-full flex items-center justify-between p-6 text-left focus:outline-none" onclick="toggleAccordion(4)">
+                    <span class="font-bold text-slate-900">Is my data secure with Tazhub?</span>
+                    <span id="icon-4" class="text-purple-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+                            <path fill-rule="evenodd" d="M12 3.75a.75.75 0 01.75.75v6.75h6.75a.75.75 0 010 1.5h-6.75v6.75a.75.75 0 01-1.5 0v-6.75H4.5a.75.75 0 010-1.5h6.75V4.5a.75.75 0 01.75-.75z" clip-rule="evenodd" />
+                        </svg>
+                    </span>
+                </button>
+                <div id="content-4" class="px-6 pb-6 text-gray-600 leading-relaxed text-sm hidden">
+                    Absolutely. We use enterprise-grade encryption and secure cloud infrastructure to keep your business data safe.
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
+                <button class="w-full flex items-center justify-between p-6 text-left focus:outline-none" onclick="toggleAccordion(5)">
+                    <span class="font-bold text-slate-900">Do I need technical knowledge to use Tazhub?</span>
+                    <span id="icon-5" class="text-purple-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+                            <path fill-rule="evenodd" d="M12 3.75a.75.75 0 01.75.75v6.75h6.75a.75.75 0 010 1.5h-6.75v6.75a.75.75 0 01-1.5 0v-6.75H4.5a.75.75 0 010-1.5h6.75V4.5a.75.75 0 01.75-.75z" clip-rule="evenodd" />
+                        </svg>
+                    </span>
+                </button>
+                <div id="content-5" class="px-6 pb-6 text-gray-600 leading-relaxed text-sm hidden">
+                    No code required. Our drag-and-drop builders and intuitive dashboard are designed for non-technical users.
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
+                <button class="w-full flex items-center justify-between p-6 text-left focus:outline-none" onclick="toggleAccordion(6)">
+                    <span class="font-bold text-slate-900">What kind of support do you provide?</span>
+                    <span id="icon-6" class="text-purple-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+                            <path fill-rule="evenodd" d="M12 3.75a.75.75 0 01.75.75v6.75h6.75a.75.75 0 010 1.5h-6.75v6.75a.75.75 0 01-1.5 0v-6.75H4.5a.75.75 0 010-1.5h6.75V4.5a.75.75 0 01.75-.75z" clip-rule="evenodd" />
+                        </svg>
+                    </span>
+                </button>
+                <div id="content-6" class="px-6 pb-6 text-gray-600 leading-relaxed text-sm hidden">
+                    We provide 24/7 customer support via chat and email to assist you whenever you need help.
+                </div>
+            </div>
+
+             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
+                <button class="w-full flex items-center justify-between p-6 text-left focus:outline-none" onclick="toggleAccordion(7)">
+                    <span class="font-bold text-slate-900">Can I manage multiple businesses with one account?</span>
+                    <span id="icon-7" class="text-purple-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+                            <path fill-rule="evenodd" d="M12 3.75a.75.75 0 01.75.75v6.75h6.75a.75.75 0 010 1.5h-6.75v6.75a.75.75 0 01-1.5 0v-6.75H4.5a.75.75 0 010-1.5h6.75V4.5a.75.75 0 01.75-.75z" clip-rule="evenodd" />
+                        </svg>
+                    </span>
+                </button>
+                <div id="content-7" class="px-6 pb-6 text-gray-600 leading-relaxed text-sm hidden">
+                    Yes, our multi-business management feature allows you to oversee different entities from a single dashboard.
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
+                <button class="w-full flex items-center justify-between p-6 text-left focus:outline-none" onclick="toggleAccordion(8)">
+                    <span class="font-bold text-slate-900">How does the AI lead generation work?</span>
+                    <span id="icon-8" class="text-purple-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+                            <path fill-rule="evenodd" d="M12 3.75a.75.75 0 01.75.75v6.75h6.75a.75.75 0 010 1.5h-6.75v6.75a.75.75 0 01-1.5 0v-6.75H4.5a.75.75 0 010-1.5h6.75V4.5a.75.75 0 01.75-.75z" clip-rule="evenodd" />
+                        </svg>
+                    </span>
+                </button>
+                <div id="content-8" class="px-6 pb-6 text-gray-600 leading-relaxed text-sm hidden">
+                    Our AI scans market data to identify potential clients that match your criteria, giving you high-quality leads instantly.
+                </div>
+            </div>
+
+        </div>
+
+    </section></section>
+
+    <script>
+        function toggleAccordion(id) {
+            const content = document.getElementById(`content-${id}`);
+            const icon = document.getElementById(`icon-${id}`);
+            
+            // Plus SVG
+            const plusSVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path fill-rule="evenodd" d="M12 3.75a.75.75 0 01.75.75v6.75h6.75a.75.75 0 010 1.5h-6.75v6.75a.75.75 0 01-1.5 0v-6.75H4.5a.75.75 0 010-1.5h6.75V4.5a.75.75 0 01.75-.75z" clip-rule="evenodd" /></svg>`;
+            
+            // Minus SVG
+            const minusSVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path fill-rule="evenodd" d="M3.75 12a.75.75 0 01.75-.75h15a.75.75 0 010 1.5h-15a.75.75 0 01-.75-.75z" clip-rule="evenodd" /></svg>`;
+
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                content.classList.add('block');
+                icon.innerHTML = minusSVG;
+            } else {
+                content.classList.add('hidden');
+                content.classList.remove('block');
+                icon.innerHTML = plusSVG;
+            }
+        }
+    </script>
+    <div class="min-h-[20vh] flex items-center justify-center bg-[#E9E4EE]">
+    
+    <a href="contacts.html" class="group flex items-center gap-3 px-8 py-4 border-2 border-slate-900 text-slate-900 font-bold rounded-full transition-all duration-300 hover:bg-[#2D186F] hover:text-white shadow-sm hover:shadow-xl inline-block">
+        <span class="text-lg">Contact Us</span>
+        
+        <svg 
+            xmlns="http://www.w3.org/2000/svg" 
+            fill="none" 
+            viewBox="0 0 24 24" 
+            stroke-width="2.5" 
+            stroke="currentColor" 
+            class="w-5 h-5 transform transition-transform duration-300 group-hover:translate-x-2"
+        >
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+        </svg>
+    </a>
+
+</div>
+
+
+
+    <footer class="relative mt-16 overflow-hidden">
+  <!-- Background -->
+  <div class="absolute inset-0 bg-gradient-to-br from-black via-slate-900 to-black"></div>
+
+  <!-- Soft Glow -->
+  <div class="absolute -top-24 -left-24 w-72 h-72 bg-indigo-600/10 rounded-full blur-3xl"></div>
+  <div class="absolute -bottom-24 -right-24 w-72 h-72 bg-purple-600/10 rounded-full blur-3xl"></div>
+
+  <div class="relative max-w-7xl mx-auto px-6 py-12 text-white">
+
+    <!-- Main Footer -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
+
+      <!-- Brand -->
+      <div class="lg:col-span-2 space-y-3">
+        <h3 class="text-xl font-bold">Tazhub LLC</h3>
+        <p class="text-gray-400 text-sm leading-relaxed max-w-md">
+          Future-ready ERP platform combining business, commerce, media
+          and AI tools — all in one ecosystem.
+        </p>
+      </div>
+
+      <!-- Platform -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-4">
+          Platform
+        </h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-indigo-400 transition">Features</a></li>
+          <li><a href="#" class="hover:text-indigo-400 transition">Pricing</a></li>
+          <li><a href="#" class="hover:text-indigo-400 transition">Docs</a></li>
+        </ul>
+      </div>
+
+      <!-- Company -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-4">
+          Company
+        </h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-indigo-400 transition">About</a></li>
+          <li><a href="#" class="hover:text-indigo-400 transition">Contact</a></li>
+          <li><a href="#" class="hover:text-indigo-400 transition">Privacy</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-4">
+          Contact
+        </h4>
+        <p class="text-sm text-gray-300">+880 1799 200102</p>
+        <p class="text-sm text-gray-300">info@tazhubllc.com</p>
+      </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="mt-10 pt-6 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+      <span>© 2026 Tazhub LLC</span>
+
+      <div class="flex gap-5">
+        <a href="#" class="hover:text-white transition">LinkedIn</a>
+        <a href="#" class="hover:text-white transition">Twitter</a>
+        <a href="#" class="hover:text-white transition">Facebook</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+    
+
+    <script>
+        const btn = document.getElementById('menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const icon = document.getElementById('menu-icon');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            
+            // Optional: Toggle between Hamburger and "X" icon
+            if (menu.classList.contains('hidden')) {
+                icon.setAttribute('d', 'M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5');
+            } else {
+                icon.setAttribute('d', 'M6 18L18 6M6 6l12 12');
+            }
+        });
+    </script>
+</body>
+</html>
